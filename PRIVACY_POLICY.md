@@ -1,50 +1,69 @@
 # Política de Privacidade — Lista Fácil
 
-**Última atualização: 31 de agosto de 2026**
+**Última atualização: 7 de dezembro de 2026**
 
-A Integra Consultora, responsável pelo aplicativo **Lista Fácil** (`com.integraconsultora.listafacil`), respeita a privacidade de seus usuários. Esta política explica como as informações são tratadas durante o uso do aplicativo.
+A Integra Consultora, responsável pelo aplicativo **Lista Fácil** (`com.integraconsultora.lista_facil`), respeita a privacidade de seus usuários. Esta política explica como as informações são tratadas durante o uso do aplicativo.
+
+A partir da versão 2.0, o Lista Fácil reúne três áreas em um único aplicativo: **Lista de compras**, **Planner** e **Finanças**. O aplicativo não exige criação de conta, não possui servidores próprios e não envia para a Integra Consultora o conteúdo que você cadastra.
 
 ## 1. Informações tratadas pelo aplicativo
 
-O Lista Fácil permite criar listas de compras e desejos, cadastrar produtos e serviços, informar preços médios, categorias, unidades de medida e quantidades. Esses dados são armazenados localmente no dispositivo do usuário. O aplicativo não exige criação de conta e não envia o conteúdo das listas para servidores próprios da Integra Consultora.
+- **Lista de compras:** listas de compras e desejos, produtos e serviços, preços médios, categorias, unidades de medida e quantidades.
+- **Planner:** tarefas, eventos, notas, rotinas, lembretes e preferências do planner, além do nome que você informar no perfil (opcional).
+- **Finanças:** receitas, despesas, contas, carteiras, cartões, faturas, categorias, vencimentos e preferências da área financeira, além do nome que você informar (opcional).
+
+Todas essas informações ficam armazenadas **somente no dispositivo**. Os dados da área Finanças são gravados de forma criptografada, com uma chave guardada no armazenamento seguro do Android.
 
 ## 2. Microfone e reconhecimento de voz
 
-O aplicativo solicita permissão para acessar o microfone somente quando o usuário utiliza a função de adicionar itens por voz. O áudio é encaminhado ao serviço de reconhecimento de voz disponibilizado pelo sistema Android ou pelo provedor configurado no dispositivo. O Lista Fácil recebe o texto reconhecido e não grava nem armazena o áudio. O tratamento realizado pelo serviço de reconhecimento de voz está sujeito à política de privacidade do respectivo provedor.
+O aplicativo solicita permissão para acessar o microfone somente quando você usa as funções por voz (adicionar itens à lista ou lançar receitas e despesas). O áudio é encaminhado ao serviço de reconhecimento de voz disponibilizado pelo sistema Android ou pelo provedor configurado no dispositivo. O Lista Fácil recebe apenas o texto reconhecido e não grava nem armazena o áudio.
 
-## 3. Publicidade
+O tratamento realizado pelo serviço de reconhecimento de voz está sujeito à política de privacidade do respectivo provedor.
 
-O Lista Fácil utiliza o Google AdMob para exibir anúncios. O Google e seus parceiros podem tratar informações como identificadores do dispositivo, endereço IP, dados de diagnóstico, interações com anúncios e informações aproximadas de localização, conforme as configurações do dispositivo, consentimentos aplicáveis e políticas do Google.
+## 3. Agenda do dispositivo (Planner)
 
-O aplicativo solicita anúncios não personalizados. Ainda assim, determinados dados podem ser tratados para entrega, medição, prevenção de fraude, segurança e limitação de frequência dos anúncios.
+Se você escolher importar compromissos para o Planner, o aplicativo solicita permissão de **leitura da agenda** do Android. Ele lista as agendas sincronizadas no aparelho (por exemplo, Google Agenda) e lê os eventos das agendas que você selecionar, no período de 30 dias atrás até 1 ano à frente. Os eventos importados ficam salvos apenas no dispositivo. O Lista Fácil não cria, altera nem exclui eventos da sua agenda e não envia esses dados a terceiros.
+
+## 4. Notificações e lembretes (Planner)
+
+Os lembretes de eventos são agendados localmente no aparelho e exibidos como notificações do Android. O aplicativo pede permissão para notificações e usa alarmes exatos para que o lembrete apareça no horário escolhido. Nenhuma informação dos lembretes é enviada a servidores.
+
+## 5. Biometria e bloqueio (Finanças)
+
+A área Finanças pode ser protegida com a biometria ou o bloqueio de tela do aparelho, ou com uma senha própria do aplicativo. A verificação biométrica é feita pelo próprio Android: o Lista Fácil recebe apenas o resultado (aprovado ou não) e não tem acesso a impressões digitais, dados faciais ou outros dados biométricos. Enquanto a área Finanças está aberta, o aplicativo bloqueia capturas e gravações de tela para proteger os dados exibidos.
+
+## 6. Exportação e compartilhamento
+
+Quando você escolhe compartilhar uma lista ou exportar suas finanças para planilha (Excel), o aplicativo gera o conteúdo no aparelho e usa o menu de compartilhamento do Android. O envio acontece somente para o aplicativo ou destinatário que você selecionar. O tratamento posterior dessas informações é responsabilidade do serviço escolhido.
+
+## 7. Publicidade
+
+O Lista Fácil utiliza o Google AdMob para exibir anúncios. Antes de carregar anúncios, o aplicativo usa a plataforma de consentimento do Google (UMP) para solicitar, quando exigido pela legislação da sua região, o seu consentimento. O Google e seus parceiros podem tratar informações como identificadores do dispositivo e de publicidade, endereço IP, dados de diagnóstico, interações com anúncios e localização aproximada, conforme as configurações do dispositivo, os consentimentos dados e as políticas do Google.
+
+Esses dados podem ser usados para entrega, medição, prevenção de fraude, segurança e limitação de frequência dos anúncios. Você pode rever suas escolhas de anúncios pelo menu da área Finanças, quando essa opção estiver disponível na sua região.
 
 Mais informações estão disponíveis na [Política de Privacidade do Google](https://policies.google.com/privacy) e na página sobre [como o Google usa informações de sites e aplicativos parceiros](https://policies.google.com/technologies/partner-sites).
 
-## 4. Compartilhamento de listas
+## 8. Armazenamento, retenção e exclusão
 
-Quando o usuário escolhe compartilhar uma lista, o aplicativo utiliza o menu de compartilhamento do Android e envia o texto somente ao aplicativo ou destinatário selecionado pelo próprio usuário. O tratamento posterior dessas informações é responsabilidade do serviço escolhido para o compartilhamento.
+As informações das três áreas permanecem no dispositivo enquanto o aplicativo estiver instalado ou até que você as exclua pelo próprio aplicativo. A desinstalação normalmente remove esses dados, de acordo com o funcionamento e as configurações de backup do Android. A chave de criptografia da área Finanças não é incluída em backups.
 
-## 5. Armazenamento, retenção e exclusão
+## 9. Segurança
 
-Listas, produtos, serviços, categorias, unidades e preços permanecem armazenados localmente enquanto o aplicativo estiver instalado ou até que o usuário os exclua. A desinstalação do aplicativo normalmente remove esses dados, de acordo com o funcionamento e as configurações de backup do Android.
+São adotadas medidas razoáveis para proteger as informações, como armazenamento local, criptografia dos dados financeiros, bloqueio por biometria ou senha e bloqueio de captura de tela na área Finanças. Nenhum método de armazenamento ou transmissão eletrônica é totalmente seguro, portanto não é possível garantir segurança absoluta.
 
-## 6. Segurança
+## 10. Crianças e adolescentes
 
-São adotadas medidas razoáveis para limitar o acesso às informações às funcionalidades necessárias. Nenhum método de armazenamento ou transmissão eletrônica é totalmente seguro, portanto não é possível garantir segurança absoluta.
+O Lista Fácil não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados pessoais de crianças. Pais ou responsáveis devem supervisionar o uso do aplicativo e as configurações de publicidade e privacidade do dispositivo.
 
-## 7. Crianças e adolescentes
+## 11. Direitos e escolhas do usuário
 
-O Lista Fácil não é direcionado especificamente a crianças menores de 13 anos e não coleta intencionalmente dados pessoais de crianças por meio de servidores próprios. Pais ou responsáveis devem supervisionar o uso do aplicativo e as configurações de publicidade e privacidade do dispositivo.
+Você pode, a qualquer momento: negar ou revogar as permissões de microfone, agenda e notificações nas configurações do Android; deixar de usar as funções por voz e a importação da agenda; excluir listas, entradas do planner e lançamentos financeiros pelo aplicativo; desativar o bloqueio da área Finanças; redefinir o identificador de publicidade; e ajustar as preferências de anúncios e privacidade do dispositivo.
 
-## 8. Direitos e escolhas do usuário
-
-O usuário pode negar ou revogar a permissão do microfone nas configurações do Android, deixar de usar o reconhecimento de voz, excluir listas e cadastros pelo aplicativo, redefinir o identificador de publicidade e ajustar as preferências de anúncios e privacidade nas configurações do dispositivo.
-
-## 9. Alterações nesta política
+## 12. Alterações nesta política
 
 Esta política poderá ser atualizada para refletir mudanças no aplicativo, nos serviços utilizados ou nas exigências legais. A data da atualização mais recente será indicada no início do documento.
 
-## 10. Contato
+## 13. Contato
 
 Para dúvidas, solicitações ou assuntos relacionados à privacidade, utilize o e-mail de contato informado na página oficial do Lista Fácil na Google Play.
-
